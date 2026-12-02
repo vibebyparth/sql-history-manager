@@ -1,0 +1,29 @@
+{
+  "name": "sql-hawkeye",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Version history and compare UI for SQL Server DDL changes",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build:client": "npm --prefix client run build",
+    "build:server": "npm --prefix server run build",
+    "build": "npm run build:client && npm run build:server",
+    "start": "npm --prefix server run start",
+    "test": "npx --prefix server tsx --test test/diff.test.mjs test/service.test.mjs test/sqlBuilder.test.mjs test/queryGridUtils.test.mjs test/sqlSuggestions.test.mjs test/nlToSql.test.mjs test/schemaCompare.test.mjs",
+    "test:db": "npx --prefix server tsx --test test/integration.db.test.mjs"
+  },
+  "keywords": [
+    "sql-server",
+    "ddl",
+    "audit",
+    "diff",
+    "schema-history"
+  ],
+  "author": "",
+  "license": "MIT"
+}

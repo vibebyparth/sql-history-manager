@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  ddl-viewer:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: sql-hawkeye
+    ports:
+      - "4000:4000"
+    environment:
+      - DB_SERVER=sqlserver
+      - DB_PORT=1433
+      - DB_NAME=master
+      - DB_USER=sa
+      - DB_PASSWORD=StrongPassword123!
+      - DB_ENCRYPT=false
+      - DB_TRUST_CERT=true
+      - PORT=4000
+    depends_on:
+      - sqlserver
+
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: ddl-sqlserver
+    environment:
+      - ACCEPT_EULA=Y
+      - MSSQL_SA_PASSWORD=StrongPassword123!
+    ports:
+      - "1433:1433"

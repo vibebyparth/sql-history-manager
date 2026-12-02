@@ -1,0 +1,12 @@
+services:
+  ddl-viewer:
+    # Replace <your-dockerhub-or-ghcr-user> with your published image
+    image: ghcr.io/vibebyparth/sql-hawkeye:latest
+    container_name: sql-hawkeye
+    restart: unless-stopped
+    ports:
+      - "4000:4000"
+    env_file:
+      - .env
+    extra_hosts:
+      - "host.docker.internal:host-gateway"

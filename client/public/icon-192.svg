@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+    <linearGradient id="iris" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="44" fill="url(#bg)"/>
+  <!-- Database Stack -->
+  <path d="M40 52c0-10 20-18 44-18s44 8 44 18v24c0 10-20 18-44 18s-44-8-44-18V52z" fill="#3b82f6"/>
+  <ellipse cx="84" cy="52" rx="44" ry="18" fill="#60a5fa"/>
+  <path d="M40 82c0 10 20 18 44 18s44-8 44-18v24c0 10-20 18-44 18s-44-8-44-18V82z" fill="#2563eb"/>
+  <path d="M40 112c0 10 20 18 44 18s44-8 44-18v24c0 10-20 18-44 18s-44-8-44-18v-24z" fill="#1d4ed8"/>
+  <!-- HawkEye Badge (cutout + eye) -->
+  <path d="M74 134c16-24 34-36 54-36s38 12 54 36c-16 24-34 36-54 36s-38-12-54-36Z" fill="#090d16" stroke="#090d16" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M78 134c15-22 32-33 50-33s35 11 50 33c-15 22-32 33-50 33s-35-11-50-33Z" fill="#1e293b" stroke="#f8fafc" stroke-width="7" stroke-linejoin="round"/>
+  <circle cx="128" cy="134" r="19" fill="url(#iris)"/>
+  <circle cx="128" cy="134" r="8.5" fill="#090d16"/>
+  <circle cx="134" cy="128" r="3.5" fill="#ffffff"/>
+</svg>
